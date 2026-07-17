@@ -1,0 +1,13 @@
+{
+  "name": "boldface-hq",
+  "version": "1.0.0",
+  "description": "Boldface HQ — see it as it happens. Client portal and admin platform.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
